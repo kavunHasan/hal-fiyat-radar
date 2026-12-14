@@ -1,0 +1,486 @@
+product_id,name,category_id,market_id,unit_id
+36873b0c-c2c8-46eb-b893-1367d8e7dfda,Ahtapot,4,1,1
+1332729c-404a-4d2f-bc91-923e60504d04,Alabalık,3,1,1
+2bf85399-06e3-4d81-9138-d8d0e04f7a0c,Barbunya,2,1,13
+e51abc8f-9f1b-4844-9a41-3ab705b86e7f,Böcek,4,1,1
+fd74bd38-f8e7-49c3-8820-68c226ad141e,Dil,2,1,1
+352ed785-f401-48a5-8e20-15296b8aadf2,Dökme Lüfer,1,1,2
+cf5a2b16-98ae-4f88-ad92-94c8aaaf1e48,Dülger,4,1,1
+aef9e852-820e-4256-8aac-29989fbfa86c,Hamsi,1,1,9
+41a33c59-5aaf-4ac5-a0fd-55018417fe06,Hamsi (Ege),1,1,9
+36534222-011f-458f-98ed-7a3abf105fcd,Hamsi (Karadeniz),1,1,9
+d0e0e7ce-b291-485c-8d0c-d4f7cc7a3070,Hamsi (donmuş),1,1,13
+84420412-bc5c-4e88-b506-3cf3e84bc099,Hamsi (karışık),1,1,9
+3be8f26e-285b-4d22-b002-c630ef809cdc,Istakoz,4,1,1
+2cdc00bb-946d-42e7-9c9d-f6df2bf019b3,Kalamar,4,1,1
+b7263fd0-66ae-4985-9352-74a1f2ff3925,Kalkan,2,1,1
+0374f79e-5ffa-4581-ae98-0c888ff42e98,Kalkan (ince),2,1,3
+fb03e669-49c0-41a1-9bd0-63784552ddef,Karides,4,1,2
+d29b8e52-c111-4751-8bd0-be7247dc73d5,Kefal,1,1,2
+6d3c0d8b-a5d1-4eec-9448-333027e8ebf7,Kofana,1,1,3
+a188ad19-c0f1-4601-bf10-5cce7b788858,Kolyoz,1,1,9
+9abf1d6c-54db-4f81-85b4-0d0bc69b1d34,Kılıç,1,1,1
+7c63c0ff-04fd-48f7-a964-a7a2f251b74a,Kıraça,1,1,2
+33f709cc-6df3-47a0-ab35-4049c53a3fea,Kırlangıç,2,1,1
+ac4de089-4d00-44f6-ac1d-a7e23cbac2ce,Levrek,1,1,1
+0672621a-e9f6-404c-99b4-5ade2c925978,Lüfer,1,1,3
+a82d9157-e24a-4f2a-a1ed-71c0bb73fd90,Lüfer (Akdeniz),1,1,1
+d929e42b-1077-4f1b-b5db-182734cabb8d,Lüfer (Kasa),1,1,5
+9da407e5-3473-4b1e-be6d-ec029e70b5aa,Lüfer (ince),1,1,3
+7caeed93-b156-498b-9be3-ceed55c69e13,Lüfer (Çanakkale),1,1,3
+432e7aa3-8ed1-428d-a4cc-0550c6194646,Mercan,2,1,1
+92158502-869b-4814-b8af-d8368b9d98d1,Mezgit,2,1,2
+bbffc66e-99dd-412a-87da-52f46104d6eb,Mezgit (ince),2,1,2
+cff0860c-5e35-4a27-8a63-480d213099ea,Mezgit (iri),2,1,2
+75800cab-72ad-4b3f-8bab-b1f14403c9da,Mırlan,2,1,2
+01df0d3a-84e8-4e35-bea9-2eadd3f3c2c9,Mırlan (ince),2,1,2
+d91d0742-21c4-4646-8ba5-70b22042ca37,Mırlan (iri),2,1,2
+83259b31-5a2d-407e-a8d0-af60439bf3c3,Norveç Somonu (Taze),1,1,1
+9d78d97e-41ae-4e66-8f70-d49d1ad3af65,Norveç Somonu (İthal),1,1,1
+1cd0393e-9135-44b8-aa71-95ef0734c645,Orkinos,1,1,1
+c4c1ebfc-deef-4bbf-b6c8-88eb00361d41,Palamut (4'lü),1,1,4
+9861398f-f778-41d6-a961-1e97e087bf0d,Palamut (5'li),1,1,4
+b5024adb-d0b6-4011-ae43-c7ad7516ad62,Palamut (6'lı),1,1,4
+79d30854-4564-46ef-a70b-4679ca573d96,Palamut (7'li),1,1,4
+2872b86f-2725-4609-81fd-f83b1a95b338,Palamut (8'li),1,1,4
+26fb7ce7-6ca2-40f4-907c-a74200e93e9b,Sardalye,1,1,9
+a50d8f16-3948-4d09-928b-520de31a10da,Sarıkanat,1,1,2
+aa58e6d7-e5b0-4b00-a421-3945eb41c1a3,Sarıkanat (Akdeniz),1,1,2
+7f49a6cb-3315-4760-a1f5-13b170ee4dd8,Sazan,3,1,1
+6042c5a4-ea85-46dc-a2c9-7f2c971a0cbb,Somon,1,1,1
+28e2457e-fb31-4412-b008-d0a8b8458a23,Somon (Yerli),1,1,3
+ed63e2c3-568c-4ac7-8561-1310e6fed4d2,Sudak,3,1,1
+408872c3-1ea6-4e60-8ca1-9bfbd44cf507,Tekir,2,1,2
+2d3fd26f-37c9-4cc7-974a-d6cddfa314d6,Tekir (ince),2,1,2
+07ed61fe-6ec4-47e0-9c26-07955a3ba629,Tekir (iri),2,1,2
+21cc2949-1983-4600-ae48-c5248ed0c78d,Torik,1,1,4
+1ef90fcb-ad00-4858-baa6-67c8e559206b,Torik (ince),1,1,4
+192535f3-22bd-4548-9150-21d66c40c774,Torik (Çanakkale ince),1,1,4
+c4c601bd-9879-448d-adad-b7248ebdda4f,Torik (Çanakkale),1,1,4
+81aecef8-49aa-43e2-addc-8c83fc0fd516,Uskumru,1,1,9
+220a62a5-edf2-4bcf-9778-f6d9419e9ddf,Vanoz,1,1,2
+043902fd-8f95-4b2c-ac22-055c7cdf6bf3,Yayın,3,1,1
+e8cba9cc-0f2f-45a9-91ba-688a88c4e9a7,Zargana,1,1,2
+51fe08f4-df9b-44e4-b3d2-9adcd5a812e5,Çinekop,1,1,13
+0a037a0b-d41a-4827-9b3c-836841db9a7e,Çinekop (Akdeniz),1,1,1
+b8ecc11c-a3da-4ab0-89ff-5040678bd588,Çinekop (ince),1,1,2
+433e77c9-1d4d-4cb5-a817-2ece82eb9bf9,Çipura,1,1,1
+b0477520-c2b7-41e9-b95b-657f275f2118,İlerya,1,1,2
+532dc7d2-1646-4f61-823a-c8895aba4e68,İnc. Tekir,2,1,3
+e205116e-81f6-4832-abdc-f391be8cb370,İnc. İstavrit,1,1,2
+ab74b1e5-251b-43ef-aa00-21570bbc400b,İri Dökme Lüfer,1,1,9
+f16fd199-4343-428e-a5eb-22d01b92f855,İspendek,1,1,1
+02068b08-e88d-4dfe-916a-16e397b3f6e4,İstavrit,1,1,9
+03ef46c2-a8e5-48f6-a4f3-96e434d9f1db,İstavrit(ince),1,1,2
+82b83f93-941b-462c-8737-e44498220590,İstavrit-Kıraça,1,1,13
+88dfa09d-6d98-45d5-bfb9-9c50ddc0ec94,İthal Kalkan,2,1,1
+6caca75b-b9ad-4457-8e12-9866f44125c5,İthal Kültür Kalkan,2,1,1
+32540ab9-0912-4c56-91bd-48e8d7dcc8f3,İthal Lagos,2,1,1
+5934f4bd-fa4d-4c88-b244-9704943dfcb3,İthal Somon,1,1,1
+e50c6204-7d71-401f-9a3c-f5a341ffb4e0,İthal Uskumru,1,1,1
+128b0a64-68d6-4d1d-b19f-b5cba13cd2cf,İzmarit,1,1,2
+b81098c0-ed39-4c91-9a60-7249ce30fdba,Acur,6,2,1
+a30c0224-1b2f-44a7-b985-7213c2308de6,Ahududu,7,2,1
+2d168eb0-3522-4783-bd9e-0adff5673eb0,Akdeniz Baharatları,6,2,9
+cc3ad26b-c589-4a7c-b6e7-7b0a810ddede,Akdeniz Yeşilliği,6,2,9
+11e951cf-20da-4b35-b30c-755a9de4baf2,Ananas,7,2,3
+d685a9bf-9598-43fc-a5bf-42dafd586a98,Armut,5,2,1
+e440c531-d3ee-40d4-940f-885619dff41c,Armut,7,2,1
+9afc5a5d-79ab-4909-8a71-f268a7a39c5c,Armut (2.kalite),5,2,1
+ede192d6-6d3a-4be5-ad68-76eab3fdfe89,Armut (Akça),5,2,1
+2bc30afa-ba0b-4d15-b787-c390b27b7838,Armut (Ankara),5,2,1
+d85e962d-18dc-4a76-8a30-4bf49b8e88df,Armut (Deveci),5,2,1
+4af6a449-d38e-4a4e-af85-f1154eea2250,Armut (Diğer),5,2,1
+a87dcbf2-200d-442f-85d9-b2ffd998d859,Armut (Frenk),5,2,1
+2987f762-1910-4350-b831-0d7e3ea76ea1,Armut (Komis),5,2,1
+e7906cc6-9cf7-4dd4-985a-36f739d24907,Armut (Margarit),5,2,1
+9d951dd9-7ca4-4481-9d42-c63ee034a808,Armut (Santamaria),5,2,1
+35177af9-7c95-4801-92cc-dcc640a91660,Asma Yaprağı,6,2,1
+f523ef1d-115b-4c37-b7cb-5b2c7a27ba97,Asparagus,7,2,3
+4ea48c0f-3d6d-439a-a381-8eb553caeb80,Avakado,5,2,3
+fe8cd1be-760c-40b9-8314-0672d8d3b8dc,Avakado,7,2,1
+bb5e3976-7d15-40ed-a682-e5d902254020,Ayva,5,2,1
+7540553f-63ec-4b0b-9a47-90f17664e7ea,Ayva ( İkinci ),5,2,1
+27aab224-a8c0-405e-8001-41afc4606760,Ayva(ikinci),5,2,1
+4c45924a-5d5b-445f-8281-3b9833324ea0,Bakla,6,2,1
+8b1e2ae3-2682-48f0-83d4-592961999731,Bakla(Sakız),6,2,1
+fe99e035-8a69-4561-b6e1-9882dd5ef0b2,Bamya,6,2,1
+4ae0e253-f61a-407e-9fc3-662ba9791112,Barbunya,6,2,1
+09410a66-7e49-44f3-b911-db03ee1b0d8a,Barbunya (Fethiye),6,2,1
+4ca9637c-b088-43bc-b6d4-27083d91497f,Bezelye,6,2,1
+e73b21f5-a1dd-4e18-9dc7-27dc34b3abb3,Bezelye (Araka),6,2,1
+a3c9af0c-8940-4ba8-9af5-9860811fe5b6,Bezelye(Sultani),6,2,1
+a6af3bc4-b71e-4138-b4de-8e7d2dda3fd4,Biber (Capia),6,2,1
+66207453-888e-4b42-8cb1-a0fb222faaa0,Biber (Capia) Sera,6,2,1
+8688ed43-9ef7-489e-be02-22c9be54dc7c,Biber (Capya) Tarla,6,2,1
+7b080af7-0b4e-4c3f-9c6f-58950d9bc979,Biber (Dolma),6,2,1
+ebd45037-d4fb-487f-951d-d34a5ad1edc7,Biber (Dolma) Antalya,6,2,1
+4ffbd650-8d03-42bd-bf04-096affdbf483,Biber (Dolma) Sera,6,2,1
+03798382-154d-4cf3-8d38-8451732fb0ce,Biber (Dolma)İkinci,6,2,1
+bd40bb22-0238-417d-a408-c0b0d4d8faf5,Biber (Köy),6,2,1
+332bf50a-4af2-4547-9e57-d3254d228042,Biber (Kırmızı),6,2,1
+577bddc9-3648-4a84-9d92-570e0d728063,Biber (Kırmızı) Tarla,6,2,1
+40389f25-f98d-4663-86f9-2d6b68643bd3,Biber (Renkli),6,2,1
+8185a31f-1224-4699-bb32-a31b78e3b666,Biber (Sivri),6,2,1
+bd7104a2-775e-4033-8e4b-c1a1d937500a,Biber (Sivri) Antalya,6,2,1
+38e5e32a-f91c-47e5-958e-3f0e6c9ab769,Biber (Sivri) Sera,6,2,1
+56db6bb7-7202-421a-99a6-ea090bbc72e0,Biber (Sivri)İkinci,6,2,1
+5d007a3f-05d0-4080-a123-d3fe287bff6d,Biber (Çarli),6,2,1
+9624f31c-63f6-4107-b9c4-63e608561b13,Biber (Çarli) Antalya,6,2,1
+3a23c106-f28f-4075-bd9c-0d633876134c,Biber (Çarli) Sera,6,2,1
+b9bc27b6-e442-4295-8cb0-2280c8036ad4,Biber (Çarli)İkinci,6,2,1
+fecb9731-ef76-4762-822f-0149c73b51e7,Biber (İkinci),6,2,1
+c4a15024-0820-4754-a8e5-55def411876b,Biber Dolma(Renkli)Sera,6,2,1
+ff3b1c20-f4d3-4d04-b094-24ea3ca3f216,Biber Köy II.,6,2,1
+e9ac07ce-471e-4acf-85ee-aa7e48fe71fc,Biber sivri kıl,6,2,1
+e0e8d0a7-288f-4b5a-89fc-08b37e83f0be,Biber(Sivri Kıl),6,2,1
+6fd5463a-46d4-4d88-8192-df58d348e294,Boncuk Fasulye,6,2,1
+33ec4d98-984a-459a-b0ff-731afa9579f1,Brokoli,6,2,1
+04b7aa8f-8dc5-4a57-a3bd-8f8fac741728,Brokoli (Paket),6,2,2
+eb47888f-72a1-42ce-8d49-b2af29afe5c7,Böğürtlen,5,2,1
+494adc39-2e1d-4360-b67e-d613441e7764,Ceviz,5,2,1
+16758602-6200-4eb9-807a-2a8e2180df0c,Dereotu,6,2,5
+8f3b2cb1-7e36-4112-ab2c-4eea16a222d8,Dereotu II.,6,2,5
+ac218bf1-0f37-45dc-a060-c42a5f326158,Domates,6,2,1
+06754a9e-54c6-4ad8-bd02-6fba600b2018,Domates ( Adana ),6,2,1
+9fbf4a37-5c84-4112-8cb4-c714d364ddb4,Domates ( Beef),6,2,1
+53a6756e-b99b-4039-8338-2e6a5c5db8c1,Domates (Antalya),6,2,1
+a5b38592-e18a-481b-8b25-d2458ed0f842,Domates (Antalya) Salkım,6,2,1
+cdfa947c-f6f1-4c53-aafb-b4458127ec50,Domates (Antalya)Kutu,6,2,1
+d6f89f44-7196-40cb-a90e-e10721da76ae,Domates (Aydın),6,2,1
+d27639c5-1db1-4951-9583-c8b5e3a1fec8,Domates (Bilecik),6,2,1
+b5315962-dc12-44d6-93ef-9d7045b53517,Domates (Ekstra),6,2,1
+b5b04eb5-c93a-4307-a121-9d58d404563d,Domates (Ektar Beef)),6,2,1
+819fe854-7cc9-40f7-93c6-04fe79453632,Domates (Ektar),6,2,1
+715c8776-d476-4363-8537-93b3f20912e8,Domates (Fethiye),6,2,1
+4df855c7-f48b-491d-a3b4-c034a75b7581,Domates (Kumluca),6,2,1
+7cea5358-955d-4235-bb75-c87490abd07f,Domates (Lüks),6,2,1
+551868e3-4d35-463e-a4cb-d35610960f24,Domates (Pembe),6,2,1
+0d44f686-a528-4270-9ae8-d96d7040b6b7,Domates (Salkım),6,2,1
+09ce2da8-d0d8-458d-b2a5-e5301ed4ef15,Domates (Salkım)organi,6,2,1
+8b6a95a1-1098-41be-9749-81548612dfaa,Domates (Sera),6,2,1
+4b4caee1-ca2f-47f7-8ad1-b099a2e39cbf,Domates (Sera)Kutu,6,2,1
+69fcb2cf-fb3f-4dc0-ba9d-2adcf4bb3bb8,Domates (Sırık),6,2,1
+6c952918-6147-41ce-87c6-891f7e50ea0b,Domates (kokteyl),6,2,1
+731174a9-4662-4add-9aff-f17641569b21,Domates (kınık),6,2,1
+e6accca4-e292-4654-97e1-305599cb6664,Domates (Çanakkale),6,2,1
+497b3130-f6ce-433e-93f0-2dacd25d5988,Domates (Çeri),6,2,1
+b3858228-4db8-4988-a92f-5066d564754d,Domates (Çıkma),6,2,1
+b7ebe2f9-b1f2-4708-989e-d17dd226adf0,Domates (İkinci kalite),6,2,1
+de946e4f-915c-475d-a388-cc8ef785e6b7,Domates Tarla (Lüks),6,2,1
+60b0cf0b-8e15-42a4-b2ec-99160590b35c,Domates(Alanya),6,2,1
+a445cb72-fccd-4959-a65a-3ba3947afe60,Domates(Lüks),6,2,1
+30aa14b8-dc04-430f-a893-a296f1c09de2,Domates(Petemek),6,2,1
+a0544e65-27e7-4919-94a3-4b85f5ebfdb7,Domates(Tarla),6,2,1
+75aae628-e0f5-48e1-a238-b8e7e5994b6d,Domates(Tokat),6,2,1
+8c4ab625-5701-49c2-baba-1c50c11032b3,Domates(Çanakkale)Lüks,6,2,1
+f2a27b94-8c86-4d92-8830-c11c270ef1c7,Dut,5,2,1
+372bbada-736d-4412-949e-de7690acc15c,Dut (Beyaz),5,2,1
+421eae16-6ee8-400a-a4b5-66ffdd9043e8,Dut (Kara),5,2,1
+141ce4a7-7807-4cec-be72-d34bb6f77f50,Elma (2. Kalite),5,2,1
+156085bf-b6f3-49bd-9794-e9206e45ebc5,Elma (Amasya),5,2,1
+3bb042f8-cb89-4f2b-8ac7-b7ae2eacdaa1,Elma (Bodur),5,2,1
+28eeb877-8ba8-4721-a80f-28d814f959bb,Elma (Ekşi),5,2,1
+7c8bcfd5-c5d6-49ba-b347-6e5c20203ad3,Elma (Golden),5,2,1
+52633921-6cbc-49b0-8e9c-c2553a23602b,Elma (Granasimit),7,2,9
+8b7c78a7-81e3-452b-842c-f1515fc1310f,Elma (Gransimit),5,2,1
+09475215-e95e-4a47-82dc-c797d16457d2,Elma (Kırmızı),7,2,9
+cf696660-8476-447c-a35c-1415956394c9,Elma (Starkin),5,2,1
+087e737d-fcdf-4477-9944-b6963d411137,Elma (kırmızı),7,2,3
+d101d12c-44ee-4bc3-95c0-e5956757d557,Elma(GoldenII.),5,2,1
+d3b88a80-681d-45fa-a17a-e087f0632561,Elma(Yeni),5,2,1
+d8797b26-7030-44bf-bdd2-96e818a0ea0e,Elma(amasya II.),5,2,1
+1ce20997-28f7-4331-998e-d78e24010e2d,Elma(fuji),5,2,1
+62233a33-bcfd-480f-b7cb-65645537715a,Elma(gala),5,2,1
+b30e9466-0f38-465d-9d34-ff67f47392f3,Elma(gransimit)II.,5,2,1
+7babdc88-b412-443b-82b2-492733876a39,Elma(starkin)II.,5,2,1
+9807424a-6a67-4394-8203-e8e830aceaa5,Elma(starking),7,2,9
+f536c228-10fc-4ee0-b3e8-8159bd71ef2e,Enginar,6,2,3
+c68cb7e9-43fe-414c-a8ef-4eb7a4a370c0,Erik,5,2,1
+4ca4bde1-158b-4ecf-a4f3-d86f19a37ae1,Erik (Anjelik),5,2,1
+fd7eb815-5ff9-4827-838e-32af24a25169,Erik (Can),5,2,1
+9a667845-2610-4d16-a156-d4aa85f083f7,Erik (Kırmızı),5,2,1
+cfc2323d-9f1d-4138-89a3-0c2727780a58,Erik (Kırmızı),5,2,1
+084992bf-8525-4e10-9851-a079e3573875,Erik (Lüks),5,2,1
+2b46cf3e-adcc-41db-ab93-0ef428d35937,Erik (Malta),5,2,1
+d002fccc-b90b-43fb-9652-22a25a7de24f,Erik (Malta),7,2,3
+44c2e9d2-1b22-40c8-b1b8-a8477b523f6f,Erik (Papaz),5,2,1
+1f21baca-eddc-47f0-a3cf-7e29936a7a1c,Erik Kırmızı,7,2,3
+15b6609a-efcc-4edf-9b4a-0903a9fee676,Erik Malta(ikinci),5,2,1
+019a07c5-1ffb-4b77-b299-716c62532e30,Erik(Alyanak),5,2,1
+e56aaaba-57cb-40f2-9861-91cd95de9459,Erik(Mürdüm),5,2,1
+f66372e0-b5e5-4e8d-95c1-5e6a6254268e,Fasulye (2.Kalite)),6,2,1
+53be2c8f-cdec-4225-9594-3986c17be185,Fasulye (Yalova),6,2,1
+6fb19737-c803-42c4-9799-72943f884aa7,Fasülye (Boncuk),6,2,1
+997a496f-3202-4143-ad77-a0392cde8e6d,Fasülye (Cino),6,2,1
+03d29574-bc47-45bb-9cb0-d9ad2cb30089,Fasülye (Nazende),6,2,1
+c1699699-7d85-4a7f-a29f-8f7f4245e089,Fasülye (Sera),6,2,1
+4d5cc921-1860-4115-b91a-331ecb92f038,Fasülye (Tepeköy Çalı),6,2,1
+d82a7e24-c881-4e13-b913-6f19f29cff6a,Fasülye (Tepeköy),6,2,1
+8a50bf9b-dd9e-4741-8d58-d88077947c73,Fasülye (Yer),6,2,1
+1caf76f1-3b20-4e53-b54d-3b05df4a93d3,Fasülye (Çalı),6,2,1
+40fa24cc-55df-4c61-8f50-07ade0c36708,Fasülye (Şeker Yer),6,2,1
+03dca521-d221-4dd4-9a55-da22555c6986,Fasülye (Şeker),6,2,1
+fb0ed409-8d37-4d17-b1e7-154b49bad69f,Fasülye (Şeker-Yenişehir),6,2,1
+7410b15c-0968-4265-bc07-c9ba6025a2ce,Fasülye(Gazipaşa),6,2,1
+a7c47533-ebaa-43f9-b015-31cf7ae0e905,Fasülye(Çalı II.),6,2,1
+5e13808e-deed-4799-8f98-a2c365d09e76,Fasülye(Çalı Sera),6,2,1
+9f7a37f5-0e0b-4e04-82d4-2b9b19f46c9c,Fasülye(Şeker-Alanya),6,2,1
+4deda22d-a3bc-4c91-9317-f1aa86802153,Fesleğen,6,2,5
+37792845-d652-4f87-969b-b81c788a585b,Franbuğaz,5,2,1
+d4659739-9843-4477-95f7-79580e54f7ba,Fındık,5,2,1
+2795479b-2e1d-4e4e-a3b4-be014c5c3d7c,Ginger (Zencefil),7,2,1
+5831262a-db7a-4ceb-8fe1-c61ed72b4eca,Greyfurt,7,2,1
+9361f1b7-825b-40e0-b234-ddf041049403,Greyfurt,5,2,1
+af8c1e4e-78d2-4234-af39-255f796e4b06,Greyfurt II.,5,2,1
+011e1416-dcad-4639-932b-38849bef5e75,Göbek,7,2,9
+a0d961d2-8e08-4f8c-9d87-8d59215518ef,Göbek Salata,6,2,3
+b05ed063-7ea1-4412-b800-020ade487a6f,Göbek Salata ( Sera ),6,2,2
+b23c4778-5f10-4251-a6ae-3969246c51bb,Göbek Salata ( ithal ),6,2,9
+8e8332cc-06a5-4a0d-ad16-63957fc8d082,Göbek Salata (2.Kalite),6,2,3
+cab11375-29e8-46aa-b9de-597814212482,Göbek Salata (6'lık),6,2,7
+0e645c73-88cf-467f-b58b-1d3eb3c840a9,Göbek Salata (Beypazarı),6,2,7
+46e5c4fe-3552-44ad-8bc4-ca4dad8066cb,Göbek Salata (Diğer),6,2,7
+2facd333-2dda-4806-948d-8c2d9fdca503,Göbek Salata (Finike),6,2,7
+d58fc85d-ec4b-459d-9a5f-fa9882db2d62,Göbek Salata (Tarsus),6,2,7
+4ee407a6-dd86-4c30-b5d0-907f13327c8f,Göbek Salata Sera (Tarsus),6,2,2
+1a034108-0633-45c5-82bb-a2ecc8d61bf3,Göbek Salata(İzmir),6,2,7
+a0a2a0df-3a60-47bb-bddb-42510a33b741,Havuç (Beypazarı),6,2,1
+34df4d28-c14b-48f2-a23b-7940cb0b1462,Havuç (Beypazarı)İri,6,2,1
+c1a3308d-55eb-423a-8c9b-7b4bb1a681f0,"Havuç (Konya,İzmir)",6,2,1
+1aa82172-4302-4185-adcb-40eacc03c9cd,Havuç (İkinci),6,2,1
+2c157900-5cd2-46fe-ab0d-a74655429cb6,Havuç I.,6,2,1
+e5e03162-b2cc-43d4-9208-6f3d94297638,Havuç Orta (Beypazarı),6,2,1
+e7ae1a5e-8a8d-4f1c-8e42-0b3267c04d15,Hindistan Cevizi,7,2,3
+583e0507-dbf8-4543-9308-03496fe5909f,Hindistan Cevizi Taze,7,2,3
+03f24cf5-adfe-4405-8398-a957d5704d84,Ispanak,6,2,1
+a27bfdda-cb4c-4c8f-94eb-7bd37756a785,Ispanak (Sera),6,2,1
+300b8aee-02f1-475b-894a-3bc5b2c69e33,Ispanak II.,6,2,1
+b1a8064b-8949-4bde-8e3b-c301f04b45c9,Kabak (Bal),6,2,1
+a4eca67b-11aa-4646-b1f3-c9df73f17593,Kabak (Bal)II.,6,2,1
+f37b513c-8ae6-4a37-81b1-0ec0092ab667,Kabak (Sakız),6,2,1
+4e83bc1d-1f02-4615-90c0-d4c540f26bd0,Kabak (Sakız) Sera,6,2,1
+e03cbcc8-2996-46c3-8b78-3ab0c149fb7b,Kabak Sakız(ikinci),6,2,1
+986b44b5-7432-4ffe-be4f-44c91855c5e7,Karambola,7,2,9
+b9aa1c40-e71e-40b8-8016-408a4daabacb,Karnabahar,6,2,1
+b6071499-4a07-4f56-ae9f-1e0d16d0a98c,Karnabahar (Antalya),6,2,3
+d5b6de21-fffe-4e14-88a3-3e9b58a541c1,Karpuz,7,2,1
+b29b1112-9ec5-420b-881e-89e500780449,Karpuz (1.Kalite),5,2,1
+33024ec3-be06-4ac7-b8ef-90f29a65ad3e,Karpuz (2.Kalite),5,2,1
+8aa442c3-bc08-4604-b837-a246dae764ae,Karpuz (Sera),5,2,1
+14661c02-1ad3-40a7-92b5-5aac4c890ef7,Karpuz (Çıkma),7,2,1
+f3bb43b6-2aa3-416a-b737-ef8c9832b9a3,Karpuz (Çıkma),5,2,1
+23c42b4f-57c5-40b9-ba5b-1ec7c2bfa0ad,Karpuz(Tekirdağ),5,2,1
+311697ac-558a-4ddf-9f41-312e56d4975b,Karpuz(Çekrdeksiz),5,2,1
+10ba026c-cadd-4820-84de-df801435e300,Kavun,5,2,1
+b7e9d2aa-27d5-4f3a-95a8-38e92443a43e,Kavun,7,2,1
+fe6b6a57-4478-4f98-8699-93c2ef8e86c0,Kavun (Biga),5,2,1
+37de5a18-e494-4773-8680-677d88634413,Kavun (Galya),5,2,1
+cb90b28a-a98c-431a-9f40-4a1e5b33ce7d,Kavun (Kırkağaç),5,2,1
+efc5549b-7422-4420-8d97-1b65e24f66d8,Kavun (sera),5,2,1
+165dd973-d2e2-495e-9899-f9b93288e445,Kavun (Çıkma),5,2,1
+82b52bef-2964-4f1f-a165-7c570315f29d,Kavun(2.Kalite),5,2,1
+44814aeb-c976-4875-9041-ab6a0fc15732,Kavun(Finike),5,2,1
+84b3e543-ff6f-4a07-b583-47edbc790d9f,Kayısı,7,2,1
+4bbedf1b-28a8-4f5a-9c2c-5e1bbe536b83,Kayısı (Iğdır),5,2,1
+6186626a-7303-4a27-b692-b6ca9616ff14,Kayısı (Malatya),5,2,1
+5fb76bfb-3205-454a-a2dc-0956d88fc9ce,Kayısı (Tokalı),5,2,1
+cda7a914-8f68-43fe-bd44-781936514013,Kayısı (İkinci),5,2,1
+2040bc66-339c-44d8-bf8c-e84d19864f0e,Kayısı (Şekerpare),5,2,1
+7c85e75d-a070-4cac-adc2-11609fe7b385,Kayısı I.,5,2,1
+57949977-3e1f-4406-b464-c5730c9034c9,Kereviz,6,2,1
+a30954e8-7b57-4291-bcc2-a081f4bd684f,Kestane,5,2,1
+b4e06f79-8499-40bb-ab6e-f55a4fdf0ba9,Kiraz,5,2,1
+fd1998ed-5aee-4b3b-8ad0-d2e29f97a38c,Kiraz,7,2,1
+75e55c27-d636-4211-8b68-ada8151936af,Kiraz (Napolyon),5,2,1
+5972af19-99dd-41ae-bbe7-5e66e460e790,Kiraz (Salihli),5,2,1
+49394d25-e448-41ca-948e-4b641f2a705d,Kiraz II.,5,2,1
+1442a528-03f7-42a2-8c96-682ac40cf212,Kiriş,6,2,1
+1c47368a-56b1-4d62-a52f-07ffea5ee7ed,Kivi,7,2,9
+45c2a9b4-84e8-42cb-aae0-940d20214101,Kivi,7,2,1
+11d5bdfc-e46e-4519-b1ff-f51f44fa33d6,Kivi (Yerli),5,2,1
+3df76248-96b7-4b95-9cbb-d49d066ab4c1,Kivi(Dökme),5,2,1
+6b820227-b3da-4229-b31b-988134ff362f,Kuzu Kulağı,6,2,1
+5b67beb7-6ba7-44fc-8bca-f60599ef74fb,Kuşkonmaz,6,2,1
+944383df-12d2-40c1-81fd-2fd8eac4da49,Kuşkonmaz,7,2,1
+1fa40605-a1f9-4f5f-8d35-f76501147b92,Kıvırcık,6,2,3
+3e8a1885-259a-4a0b-9bdc-5198da342f6f,Kıvırcık (2.Kalite),6,2,3
+bba69c12-c1bd-4c41-b99c-c37675d5466b,Kıvırcık (Antalya),6,2,7
+03fb75b7-b943-4033-9b08-93904afb1e9c,Kıvırcık (Beypazarı),6,2,7
+6263d295-c25e-45bd-a9a7-ee5d9e527d9b,Kıvırcık (Beypazarı-Tekirdağ),6,2,7
+ba0b3335-fd77-4f21-bbb7-7ef0542159d6,Kıvırcık (Diğer),6,2,7
+ec879166-20d7-4ead-828f-a118475eb429,Kıvırcık (Sera),6,2,7
+734c73b0-c5fb-447c-a2e2-d726f86f83e4,Kıvırcık (Tarsus),6,2,7
+3d81beca-1707-4252-bb39-039a2d609b31,Kıvırcık (İzmir),6,2,2
+a685e5d1-e755-454f-8c26-65bdab0dcff0,Kıvırcık Kırmızı(Lolorosso),6,2,3
+dff682d2-5161-45c3-abf6-d4fb8f86c219,Kızılcık,5,2,1
+eb58389e-2a3d-4ea5-a1b2-0dbcd6b01bd7,Lahana (Beyaz adet),6,2,1
+d9c1b79d-55a0-4f59-9cbf-e10be5350a3c,Lahana (Beyaz),6,2,1
+ec77b2c1-afa8-4fa4-8042-7ad925e00912,Lahana (Beyaz) Çv,6,2,3
+40088a8d-dfeb-4460-ae44-f34381bf3251,Lahana (Brüksel),6,2,1
+2319f101-f8ef-4c0f-8635-18f034392392,Lahana (Kara),6,2,1
+d2b15349-53ed-4bcf-a7f5-fa52792cc0cf,Lahana (Kırmızı),6,2,1
+8e490bbd-56b6-47dc-a56a-38e913ab124a,Limes,7,2,1
+14a33a31-a74d-4802-a80e-833527afe45b,Limon,5,2,1
+a7c3dfb1-05bc-4cb2-a824-b4c2e6a70e46,Limon (Enter),5,2,1
+21b73081-da5c-4b92-9c08-66a4b96e6e81,Limon (Lamas),5,2,1
+a96039cc-f7e6-4fcc-b7e5-40e5fc7df918,Limon (Mayer),5,2,1
+ba64354b-8c27-4253-9cf2-85770f5d5e77,Limon (Taze),5,2,1
+3c0c1b87-0a44-4d79-ac06-ec5d4bc85333,Limon (Çıkma),5,2,7
+00189c3f-6126-4c77-bcd3-9390a9e3e745,Mandalina,5,2,1
+4e08ad73-6243-427e-850a-1a15bf9ce196,Mandalina,7,2,1
+ba0a1374-4456-4f20-a6bb-e5cf1cf89a32,Mandalina (2.kalite),5,2,1
+171fd25d-f572-42fd-83b9-0d445e3d5ff9,Mandalina (Finike),5,2,3
+da991a51-d36f-4656-a153-ad7b353086e1,Mandalina (Hatay),5,2,1
+d0a0d802-d1fd-4b6f-addf-1d9e8a9cfc22,Mandalina (King),5,2,1
+31906919-3ada-4582-84e3-7bd7f1fe66fd,Mandalina (Klement),5,2,1
+2619593b-f4df-4fdc-904c-3f2bd087785b,Mandalina (Kıbrıs),5,2,1
+0e1f4f2e-27e0-4aec-8f69-d5d75610cbe8,Mandalina (Minolya),5,2,1
+d0850947-6962-410e-8aa5-c4facd724397,Mandalina (Satsuma),5,2,1
+a7b3a160-6141-4390-8ed6-8f05ffc7aa11,Mandalina (İzmir),5,2,1
+29f4c2aa-4148-4f9e-a08e-e84924f0689a,Mandalina I.,5,2,1
+fff23a1a-1ab3-4d10-bb82-37bb20b352fa,Mandalina(ikinci),5,2,1
+e75714b0-aeae-443a-ba57-e7caa450ab89,Mango,7,2,3
+aa823e54-2c8e-4838-abca-a1a08ea37e50,Mantar,6,2,1
+7fe1ae6d-07f3-4f8f-92e4-e6065ef26446,Mantar(Paket),6,2,8
+f1c688d8-e84b-45f9-a1ce-0c8f7380d9c7,Mantar(İstiridye),6,2,1
+5e47bbee-0a90-493d-96d4-464b0b43f7a6,Marul,6,2,3
+9d2eedde-194e-4a91-81cf-64c4e51613c7,Marul ( Sera ),6,2,2
+cf1ae2ad-a6a0-46cc-97ae-bb42a8c80cb2,Marul (8'lik),6,2,2
+7d2d9433-9ef5-4cfb-9292-4061c509fbda,Marul (II.),6,2,3
+678012e6-68c4-4fd4-9941-774300710330,Marul II.,6,2,1
+3bef81a6-0efd-46ef-b691-ca2a4b3f7f93,Maydonoz,6,2,5
+a4399949-cedd-47ed-9656-f1bfb044a093,Maydonoz II.,6,2,5
+2de6a647-cee9-44d9-a820-f8ec4bbaceeb,Maydonoz(150'lik),6,2,6
+2ad27e68-1cdf-4f30-a754-25b00ba13ebc,Muz (1. Kalite),7,2,1
+b00bf2d7-b8df-44e3-9f27-90c9b958f9ad,Muz (2. Kalite),7,2,1
+f123921f-d424-4b73-a489-da30045fbc16,Muz (Yerli),5,2,1
+2b3641a3-a3fb-4cec-867f-0e3aaa9760fa,Muz 2. Kalite,5,2,1
+98cab396-178c-459d-a19a-4dd58c8fdb31,Muz(Yerli II.),5,2,1
+96387734-0051-44e9-bedc-2e0d3f7dbed1,Muşmula,5,2,1
+c24f4944-cd2f-4d03-98dc-161527912999,Mısır,6,2,3
+439d0148-5533-4b9d-9c67-ad0f6d529fd4,Mısır (Taze),6,2,1
+b36b1eb3-c987-46d1-808c-a550f167543c,Nane (Tekli),6,2,5
+7e544452-03fd-4c82-aa57-c7a8a0ab621a,Nane II.,6,2,5
+f67829d7-0fb5-4146-90b9-c8173f2320e5,Nar,5,2,1
+64587163-d3f1-4fa1-bbe3-add7c3f40767,Nar(II.),5,2,1
+c5102a8f-3b37-4d58-b6c2-5a0a8fb98154,Nektarin,5,2,1
+cea083ed-215d-4ef6-9e5a-aa6909880368,Nektarin,7,2,1
+efee19fb-78d0-4499-9e4c-901cb6cbf487,Nektarin (Beyaz),5,2,1
+26345f03-1354-4529-98e5-e9dd269e3a68,Nektarin II.,5,2,1
+8fc796f3-6fe1-4747-a043-cd032ea0306d,Pancar,6,2,1
+181d6e1d-ee2e-4e88-858f-6ec639248891,Pancar ( Torba ),6,2,1
+40d26102-0ddf-429c-9e24-23ef9d01373a,Pancar(Demet),6,2,1
+f8e1678c-9179-4ce2-8f7f-9fb7bf094565,Papaya,7,2,3
+3c8e3a1a-2ef4-4cf9-8c89-2a22234a2963,Patates,6,2,1
+8917757f-a926-4bbb-8170-49bc3ce630ac,Patates (1.kalite),6,2,1
+9ebc9bb2-b315-4741-8520-71d67c6ad1bd,Patates (2.kalite),6,2,1
+53b0a845-413b-454f-ac68-97944a89e024,Patates (Dev),6,2,1
+c64a0e3f-5dc1-42b1-a57e-8444817cff89,Patates (Paket),6,2,1
+2e0615af-1448-48d5-b22b-77903d785bb4,Patates (Taze),6,2,1
+7d678e52-e18f-4bd7-8848-fbc0c578cb8e,Patates(Yeni),6,2,1
+312add7d-88bf-46d2-b944-95f680e40aef,Patlıcan (Pal.Keb.),6,2,1
+fffbe6fb-6832-49a2-8dd1-14d6b62fff74,Patlıcan (İkinci),6,2,1
+5644605d-e0a1-4baa-a3c6-cfb8998d0b8b,Patlıcan Antalya (Sera),6,2,1
+1a90c148-edb7-4c79-b979-c37d647f4ef0,Patlıcan Bostan,6,2,1
+e5a5675a-774e-46e7-96b3-97c106e5612f,Patlıcan Bostan (Sera),6,2,1
+dd7dfa37-b780-4fa2-813b-040cc6509685,Patlıcan Bostan(Cam.Ser),6,2,1
+c120bc9a-7670-41aa-9a10-df64d7512baf,Patlıcan Bostan(Sera),6,2,1
+1358df5f-fc3f-409b-8a70-d3f24f345515,Patlıcan I.,6,2,1
+ab40cf1c-f4a4-410c-80b2-680fb4d98c23,Patlıcan Sera,6,2,1
+fa5b75dc-10d0-48f3-837c-09e682fe46ad,Patlıcan(gönen),6,2,1
+40baf128-697f-415d-ab61-d77f7a9dce71,Pazı,6,2,1
+295ea9b8-8e87-42ad-8e27-1741623a4663,Pepino,7,2,1
+43e6dae3-cebe-4589-97f5-949c3d40ec42,Pitahaya (Ejder Meyvesi),5,2,3
+c6f36f20-5819-4da1-bb30-7711db70d327,Pomelo,7,2,3
+6bb77263-19e5-400f-9b3c-fc59886c3b57,Portakal,5,2,1
+b1aa9404-3f52-4c49-bd8c-c6f8281e5e87,Portakal,7,2,1
+f672d9e1-97df-4f18-b9a2-e03853e6fa3c,Portakal (2.kalite),5,2,1
+3635a278-d859-40cd-8b3d-0acc47fff76b,Portakal (Finike Çavdır),5,2,1
+cba87bbd-82da-4a90-8d7e-96b4b8487341,Portakal (Finike),5,2,1
+ebbbe553-8461-4085-bd3d-ee04c4bdb68d,Portakal (Sıkmalık),5,2,1
+4c8f2f01-7ccb-47f7-a57e-eafd3162f1c0,Portakal (Valensiya),5,2,1
+fd97bf00-8bcf-495b-a121-d880f435b81f,Portakal (Waşington),5,2,1
+ef400506-e257-4ea5-8785-a754c452c488,Portakal(Yafa),5,2,1
+f1f41075-146f-4149-8015-1ce89667cc5e,Portakal(lüx),5,2,1
+e2802572-873e-4c99-9628-b434f3d90494,Pshalis,7,2,1
+a195eb28-aba3-4f6f-9d35-47ccdd214ac4,Pırasa,6,2,1
+7f626068-f8e2-4ad4-86b4-254132d41b50,Roka,6,2,5
+0b160b51-e7f0-4f55-b240-ab9ffbf4b1f0,Roka II.,6,2,5
+e57ec331-0842-4aae-a152-7a7e01577f86,Salata (Fethiye),6,2,1
+ae5fd971-562f-420d-ac1c-0517c7720764,Salata (Gazipaşa),6,2,1
+f0130997-3707-4c9e-95f8-2de7ad8540a4,Salata (Silor),6,2,1
+0cdca53e-a0c7-4db3-b98b-b5160c35ecf3,Salata (Silor-Yalova),6,2,1
+8ed7e0b9-a455-429c-8f67-bd73438083f1,Salata (Turşuluk),6,2,1
+295bcef9-00bc-4a5d-875d-e6e8f6c1b99d,Salata (Çengelköy),6,2,1
+a8527810-19dd-447b-8d56-db806381ae02,Salata (Çengelköy) silor,6,2,1
+519f4c64-4802-4341-a832-c09ea310b82b,Salata(Antalya),6,2,1
+362e33a6-8fe8-4484-a70a-565522b4ccf3,Salata(çengelköy II.),6,2,1
+e044ff3f-caea-4c38-8d36-ec0772fbf11e,Salata(İzmir),6,2,1
+e0b76342-e4b0-4f6b-b260-99dfd0cc7ac2,Salatalık I.,6,2,1
+d37e356b-92fd-4116-98df-959b4964b555,Salatalık(Acur),5,2,1
+a2eefaac-da2f-4ce6-b17c-56fd95f896e8,Salatalık(acur),6,2,1
+6a7709c6-2b4f-407d-8145-3f6c7e2e6104,Salatalık(İkinci),6,2,1
+a61e1070-e40f-45ed-beb4-feb08dc6488c,Salihli Kiraz,5,2,1
+3dac5bb2-d6f6-4b8c-9d5e-45d774543e29,Sarımsak,6,2,1
+ae2996f4-1020-4658-91fc-21e0d63a6309,Sarımsak,7,2,1
+6fee190f-2019-40d0-8b8c-13967a023a91,Sarımsak (Kuru),6,2,1
+0198546c-ffb1-4f2f-8ba5-cf1858d1112b,Sarımsak (Yeşil),6,2,1
+1584b356-3f93-404d-82a8-6255a448c2f5,Sarımsak taze yapraklı,6,2,1
+e102d33f-8c8c-4836-9f1e-90025b3e5256,Sarımsak(II.),6,2,1
+0f9b79f7-07d5-466f-9e26-13150ea93f85,Sarımsak(Taze),5,2,1
+d671b2fc-d00c-4958-9376-0108a47f1862,Semizotu,6,2,1
+8134ceec-89d0-45af-aaba-2b5a30460664,Semizotu (Aşılı),6,2,1
+e2678ae7-074d-4e05-9446-d69ebca36223,Soğan (Kırmızı Balık),6,2,1
+3b242877-ea38-427f-9105-064ffed41385,Soğan (Taze),6,2,1
+fe86f625-e0de-4a72-9a31-b50cc1122513,Soğan (Tekirdağ),6,2,1
+bdb0482f-e969-4a4d-8378-895fd20f8638,Soğan (Yeşil Soyulmuş),6,2,1
+7ab3bce0-333c-4e6a-962f-1965da1b36f4,Soğan (Yeşil),6,2,1
+edd134f5-d598-48d9-a029-93b41e874d70,Soğan Kuru,6,2,1
+87e1f3dc-019c-4bab-b3d7-a04a1a7d279b,Soğan Kuru II.,6,2,1
+81b46534-98d0-415a-a309-f1ae3d108b82,Soğan Kuru(ikinci),6,2,1
+b24327f4-5977-4b6a-a271-bea94fe4e0c6,Soğan Taze (Topraklı),6,2,1
+991fe1d2-f903-45d5-9e18-50361a93ba20,Soğan(Kuru),6,2,1
+ae2c3a85-d92b-4bd4-b257-bc11db7a6bc1,Soğan(kuru mor),6,2,1
+cd86356e-2e36-46aa-92d8-8aec1e3a0232,Soğan(mor),6,2,1
+70208d7e-2359-4e1e-b914-667487f7fac3,Tereotu,6,2,5
+1b84d414-b4b8-4f46-aec3-3fb739842207,Trabzon Hurması,5,2,1
+b1174c17-6aa0-4ea5-b72a-59762e488e7f,Turp,6,2,1
+bc5a8205-57c4-4144-bdfe-da3a0c64a604,Turp (Japon),6,2,1
+eb8d8438-92bb-487d-89a7-225614517168,Turp (Kırmızı),6,2,1
+f44be421-cce9-4589-b19d-403fd466a8a3,Turp(Şalgam),6,2,1
+7bc005ca-3cd9-4bb3-abcc-8de2ba7a1835,Vişne,5,2,1
+889ab9ad-2e71-4457-bfff-ccead84e9257,Yaban Mersini,7,2,1
+265c58da-ab1a-4b67-9f2f-0eb0ffe54b64,Yaprak (Taze),6,2,1
+cf245ef5-977e-451f-9718-6173886fc4da,Yer Elması,6,2,1
+77ac84cd-efbd-4491-9da4-6c79ecccd6e8,nar,7,2,1
+3069472a-615e-4b09-af8b-069e3994d6eb,Çağla (Badem),5,2,1
+0b997d35-caf1-461d-8de2-83e9211fbb48,Çilek,5,2,1
+0026d37b-bd5a-4491-b3a8-1e967d9a09b2,Çilek (Dökme),5,2,1
+59db4900-1b7e-4c29-b42f-4bc769556567,Çilek (Uludağ),5,2,1
+ad4aa4f3-f227-47f9-b8df-21ac61ed8cdb,Çilek II.,5,2,1
+11751227-edf8-45da-bd52-c6343238e873,Çilek(I.),5,2,1
+b55c3cf1-326d-4867-a280-a61792ff741d,Çilek(Uludağ),5,2,1
+463678d5-2624-41c2-97cc-f5f27cee25e1,Üzüm,7,2,1
+f8147b85-52bd-4fcf-91ed-2125e7aae22e,Üzüm,5,2,1
+6f5d29db-d181-4e08-851c-62ed463db41b,Üzüm (2.kalite),5,2,1
+0590c8df-c430-4638-b34b-629dbf967bcb,Üzüm (Kırmızı),7,2,1
+bd2170cd-065e-416d-aa9d-9f66bb3f39ad,Üzüm (Mor)Lüks,5,2,1
+d294c42b-d296-4173-9bf2-b6c72e60b401,Üzüm (Müşküle),5,2,1
+575d877e-ee9e-4fe6-80a3-bcff066bf5f8,Üzüm (Rezzaki),5,2,1
+1d94d348-c2d2-4012-b7b2-ac4fa4579c93,Üzüm (Siyah),7,2,1
+42afc0ce-5dc6-405e-be3f-4eb45aaa1007,Üzüm (Siyah),5,2,1
+cf157bce-64fd-48d9-bce6-8bdbbd3ce37e,Üzüm (siyah)Lüks,5,2,1
+bde4123d-9e3f-43a8-bab1-9cc696c15080,Üzüm (Çavuş),5,2,1
+a16f06e4-65a2-4ad1-bd1a-2f2e17066f87,Üzüm (Çekirdeksiz),5,2,1
+c3676908-7783-472b-90d3-07d456b0224b,Üzüm (Çekirdeksiz),7,2,1
+7625b140-afb3-4b74-9fbc-313b5bd76109,Üzüm (İzm. Çekirdeksiz),5,2,1
+343bb40f-a3da-400e-bc80-7ac3e86d12e5,Üzüm (İzmir),5,2,1
+cf6ff5b9-880b-46ba-b852-fa9d41d59f7a,Üzüm(Siyah),5,2,1
+2e59c665-22ed-4171-b55f-e96b56ee2e24,Üzüm(redglobe),5,2,1
+a02d6149-cd8b-451b-91d6-23ed8614cc6d,İncir,5,2,1
+32d6af2a-4000-4e44-9bbe-d81bae659a90,İncir (Siyah),5,2,1
+443479ee-1663-4546-ab08-a794dec6ac94,İncir(Beyaz),5,2,1
+fc78f2b4-8e4d-412f-9f34-7229ac0fd070,İncir(Kavak),5,2,1
+22268182-69f3-40ce-b612-2a1435b8ab03,Şeftali,5,2,1
+300f71cd-9d7d-44bd-be7b-c115918dc2ab,Şeftali(ikinci),5,2,1

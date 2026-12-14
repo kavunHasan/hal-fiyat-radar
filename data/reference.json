@@ -1,0 +1,103 @@
+{
+ "categories": [
+  {
+   "HalId": 1,
+   "Id": 4,
+   "Kategori": "Diğer Su Ürünleri"
+  },
+  {
+   "HalId": 1,
+   "Id": 2,
+   "Kategori": "Dip Balıkları"
+  },
+  {
+   "HalId": 1,
+   "Id": 3,
+   "Kategori": "İç Su Balıkları"
+  },
+  {
+   "HalId": 2,
+   "Id": 7,
+   "Kategori": "İthal Ürünler"
+  },
+  {
+   "HalId": 2,
+   "Id": 5,
+   "Kategori": "Meyve"
+  },
+  {
+   "HalId": 1,
+   "Id": 1,
+   "Kategori": "Pelajik Balıklar"
+  },
+  {
+   "HalId": 2,
+   "Id": 6,
+   "Kategori": "Sebze"
+  }
+ ],
+ "markets": [
+  {
+   "Hal": "Meyve - Sebze",
+   "Id": 2
+  },
+  {
+   "Hal": "Su Ürünleri",
+   "Id": 1
+  }
+ ],
+ "measure_types": [
+  {
+   "Birim": "Adet",
+   "Id": 3
+  },
+  {
+   "Birim": "Çift",
+   "Id": 4
+  },
+  {
+   "Birim": "Çuval",
+   "Id": 6
+  },
+  {
+   "Birim": "Demet",
+   "Id": 5
+  },
+  {
+   "Birim": "GÜMÜŞ",
+   "Id": 12
+  },
+  {
+   "Birim": "Kap",
+   "Id": 13
+  },
+  {
+   "Birim": "Kasa",
+   "Id": 2
+  },
+  {
+   "Birim": "Kilogram",
+   "Id": 1
+  },
+  {
+   "Birim": "Koli",
+   "Id": 11
+  },
+  {
+   "Birim": "Kutu",
+   "Id": 9
+  },
+  {
+   "Birim": "Paket",
+   "Id": 8
+  },
+  {
+   "Birim": "Poşet",
+   "Id": 10
+  },
+  {
+   "Birim": "Sandık",
+   "Id": 7
+  }
+ ]
+}
