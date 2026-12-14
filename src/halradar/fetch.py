@@ -27,7 +27,8 @@ def refresh_reference(api: HalApi, data_dir: Path) -> None:
         "measure_types": api.measure_types(),
     }
     path = data_dir / "reference.json"
-    path.write_text(json.dumps(ref, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    text = json.dumps(ref, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
+    path.write_text(text, encoding="utf-8", newline="\n")
 
 
 def backfill(api: HalApi, data_dir: Path, since: str | None = None, pause: float = 0.3) -> dict:

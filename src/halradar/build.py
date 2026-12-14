@@ -52,7 +52,7 @@ def _clean(obj):
 def _json(path: Path, obj) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     text = json.dumps(_clean(obj), ensure_ascii=False, separators=(",", ":"), default=_default, allow_nan=False)
-    path.write_text(text + "\n", encoding="utf-8")
+    path.write_text(text + "\n", encoding="utf-8", newline="\n")
 
 
 def _default(o):
@@ -121,7 +121,7 @@ def write_backtest_report(bt: pd.DataFrame, scores: pd.DataFrame) -> None:
         "year's change over the same weeks.",
         "",
     ]
-    (REPORTS / "backtest.md").write_text("\n".join(lines), encoding="utf-8")
+    (REPORTS / "backtest.md").write_text("\n".join(lines), encoding="utf-8", newline="\n")
 
 
 def build(do_backtest: bool = False, data_dir: Path = DATA, site_data: Path = SITE_DATA) -> dict:
@@ -145,7 +145,7 @@ def build(do_backtest: bool = False, data_dir: Path = DATA, site_data: Path = SI
     # weekly summary: regenerate only when the week changes (avoids daily LLM calls)
     summary_path = data_dir / "summaries" / f"{week.date().isoformat()}.json"
     if summary_path.exists():
-        summary = json.loads(summary_path.read_text(encoding="utf-8"))
+        summary = json.loads(summary_path.read_text(encoding="utf-8", newline="\n"))
     else:
         facts = build_facts(changes, anomalies, seasonal, fc, scores, week)
         res = write_summary(facts)
