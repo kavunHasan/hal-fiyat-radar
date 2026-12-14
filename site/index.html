@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hal Fiyat Radarı · İstanbul hal fiyatları</title>
+<meta name="description" content="İstanbul hal fiyatları: haftalık değişim, olağan dışı hareketler, mevsimsellik ve kısa vadeli tahmin.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="viz-root">
+<header class="top">
+  <div class="wrap">
+    <h1>Hal Fiyat Radarı</h1>
+    <p class="lede">İstanbul Meyve-Sebze Hali toptan fiyatları, her gün güncellenir.</p>
+    <p class="meta" id="meta">Yükleniyor…</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card" aria-labelledby="h-summary">
+    <h2 id="h-summary">Haftanın özeti</h2>
+    <p id="summary-text" class="summary"></p>
+    <p class="note" id="summary-note"></p>
+  </section>
+
+  <section class="card" aria-labelledby="h-product">
+    <div class="row-head">
+      <h2 id="h-product">Ürün fiyatı ve tahmin</h2>
+      <div class="controls">
+        <label for="product-select" class="sr">Ürün</label>
+        <select id="product-select"></select>
+        <div class="seg" role="group" aria-label="Zaman aralığı">
+          <button data-range="1">1Y</button><button data-range="3" aria-pressed="true">3Y</button><button data-range="6">6Y</button>
+        </div>
+      </div>
+    </div>
+    <div class="stats" id="product-stats"></div>
+    <div class="chart" id="price-chart" role="img"></div>
+    <p class="note">Çizgi: haftalık ortalama fiyat (birinci kalite çeşitlerin orta fiyatlarının medyanı). Gölgeli alan: 4 haftalık tahminin %80 aralığı.</p>
+    <h3>Mevsimsellik</h3>
+    <div class="chart small" id="season-chart" role="img"></div>
+    <p class="note">Aylık mevsimsel endeks: 1,00 = yıllık eğilim düzeyi. Enflasyon etkisi 52 haftalık hareketli ortalamayla ayrıldı.</p>
+  </section>
+
+  <div class="grid2">
+    <section class="card" aria-labelledby="h-up">
+      <h2 id="h-up">En çok artanlar</h2>
+      <p class="note" id="movers-week"></p>
+      <ol class="movers" id="movers-up"></ol>
+    </section>
+    <section class="card" aria-labelledby="h-down">
+      <h2 id="h-down">En çok düşenler</h2>
+      <p class="note">&nbsp;</p>
+      <ol class="movers" id="movers-down"></ol>
+    </section>
+  </div>
+
+  <section class="card" aria-labelledby="h-anom">
+    <h2 id="h-anom">Olağan dışı hareketler</h2>
+    <p class="note">Son 12 hafta. Haftalık değişimi, ürünün son bir yıldaki değişimlerine göre aşırı olan haftalar (sağlam z-puanı ≥ 3,5).</p>
+    <div class="table-wrap"><table id="anomaly-table">
+      <thead><tr><th>Hafta</th><th>Ürün</th><th class="num">Değişim</th><th class="num">Fiyat</th><th class="num">z</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+
+  <section class="card" aria-labelledby="h-model">
+    <h2 id="h-model">Tahmin modeli ne kadar iyi?</h2>
+    <p class="note">Geriye dönük test: model her tahmin noktasında yalnızca o güne kadarki veriyle yeniden eğitildi. Ortalama mutlak yüzde hata (MAPE), düşük olan iyidir.</p>
+    <div class="table-wrap"><table id="backtest-table">
+      <thead><tr><th>Ufuk</th><th class="num">Naif</th><th class="num">Mevsimsel naif</th><th class="num">Model</th><th class="num">%80 aralık isabeti</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Veri: <a id="src-link" href="https://data.ibb.gov.tr/dataset/hal-urunleri-ve-fiyatlari-web-servisi">İBB Açık Veri Portalı, Hal Ürünleri ve Fiyatları Web Servisi</a>,
+  <a href="https://data.ibb.gov.tr/license">İBB Açık Veri Lisansı</a> kapsamında kullanılmıştır. Fiyatlar toptan haldir; perakende fiyatlar farklıdır. Bu sayfa yatırım ya da ticari tavsiye değildir.</p>
+</footer>
+<div id="tip" class="tip" role="status" hidden></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
